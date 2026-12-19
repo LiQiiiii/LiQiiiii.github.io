@@ -231,7 +231,7 @@
       "venue": "Preprint (2026)",
       "type": "preprint",
       "thumbnail": "images/thumbs/28.jpg",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "links": {
         "pdf": "https://arxiv.org/pdf/2612.16310",
@@ -252,7 +252,7 @@
       "venue": "Preprint (2026)",
       "type": "preprint",
       "thumbnail": "images/thumbs/24.jpg",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "links": {
         "project": "https://lexiang-xiong.github.io/Awesome-Efficient-MAS/",

@@ -276,7 +276,7 @@
       "venue": "Transactions on Machine Learning Research (TMLR'26)",
       "type": "publication",
       "thumbnail": "images/thumbs/3.jpg",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "links": {
         "pdf": "https://arxiv.org/pdf/2506.13759",
@@ -330,7 +330,7 @@
       "venue": "USENIX Security Symposium (USENIX Security'25)",
       "type": "publication",
       "thumbnail": "images/thumbs/4.jpg",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "links": {
         "pdf": "https://arxiv.org/pdf/2506.06112",

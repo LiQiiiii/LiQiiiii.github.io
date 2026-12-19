@@ -40,6 +40,31 @@
       }
     },
     {
+      "title": "M-WAM: Motion-Centric World Action Model",
+      "authors": [
+        "Guangyang Wu",
+        "Dingyi Zhao",
+        "Xiaohong Liu",
+        "Xiufeng Song",
+        "Qi Li",
+        "Qiuhong Shen",
+        "Guangzhao Li",
+        "Yueming Lyu",
+        "Guangtao Zhai",
+        "Xinchao Wang"
+      ],
+      "venue": "International Conference on Learning Representations (ICLR'27)",
+      "type": "publication",
+      "thumbnail": "images/thumbs/26.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "project": "https://whuzhaodingyi.github.io/M-WAM/",
+        "pdf": "https://arxiv.org/pdf/2607.15207",
+        "code": "https://github.com/LiQiiiii/BadWAM"
+      }
+    },
+    {
       "title": "BadWAM: When World-Action Models Dream Right but Act Wrong",
       "authors": [
         "Qi Li",

@@ -18,6 +18,24 @@
       }
     },
     {
+      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "authors": [
+        "Xinyang Zhou",
+        "Zigeng Chen",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/28.jpg",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2612.16310",
+        "code": "https://github.com/xyangzhou/SC-dLLM"
+      }
+    },
+    {
       "title": "Efficiency in LLM Multi-Agent Systems: A Survey",
       "authors": [
         "Qi Li *",

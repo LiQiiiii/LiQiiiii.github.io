@@ -18,6 +18,209 @@
       }
     },
     {
+      "title": "WorldLeague: Benchmarking Physical Agency",
+      "authors": [
+        "Xinyang Zhou",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/29.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "project": "https://xyangzhou.github.io/WorldLeague/",
+        "pdf": "https://arxiv.org/pdf/2611.30989",
+        "code": "https://github.com/xyangzhou/WorldLeague"
+      }
+    },
+    {
+      "title": "HINT-WAM: Hindsight-Informed Training for World Action Models",
+      "authors": [
+        "Phuong Tuan Dat",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/30.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "project": "https://tuandattt.github.io/hintwam/",
+        "pdf": "https://arxiv.org/pdf/2611.24789",
+        "code": "https://github.com/tuandattt/hintwam_code"
+      }
+    },
+    {
+      "title": "Jeveration: System One Models Now Generate",
+      "authors": [
+        "Yuhe Liu *",
+        "Qi Li *",
+        "Shihua Zhang",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/31.jpg",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "project": "https://carol-lyh.github.io/Jeveration/",
+        "pdf": "https://arxiv.org/pdf/2611.24738",
+        "code": "https://github.com/Carol-lyh/Jeveration"
+      }
+    },
+    {
+      "title": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models",
+      "authors": [
+        "Lichen Li *",
+        "Ziping Dong *",
+        "Sicheng Feng",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/32.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "project": "https://lichenlillc.github.io/SO-Arena/",
+        "pdf": "https://arxiv.org/pdf/2611.15777",
+        "code": "https://github.com/holdrain/SO-Arena"
+      }
+    },
+    {
+      "title": "DynaFlow: Learning Free-Form Multi-Agent Orchestration",
+      "authors": [
+        "Ruhao Liu *",
+        "Qi Li *",
+        "Shizun Wang",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/33.jpg",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "project": "https://amiya-special.github.io/DynaFlow-website/",
+        "pdf": "https://arxiv.org/pdf/2610.34467",
+        "code": "https://github.com/amiya-special/Dynaflow"
+      }
+    },
+    {
+      "title": "OP-Print: Tracing Membership Imprints in On-Policy Self-Distillation",
+      "authors": [
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/34.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2610.31616"
+      }
+    },
+    {
+      "title": "PRISM: PRIvileged Sibling-guided Multi-Agent Topology Design",
+      "authors": [
+        "Phuong Tuan Dat",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/35.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "project": "https://tuandattt.github.io/prism_project_web/",
+        "pdf": "https://arxiv.org/pdf/2610.20628",
+        "code": "https://github.com/tuandattt/PRISM"
+      }
+    },
+    {
+      "title": "Residual Transferability in Neural Image Watermarking",
+      "authors": [
+        "Ziping Dong",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/36.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "project": "https://holdrain.github.io/Coverlock/",
+        "pdf": "https://arxiv.org/pdf/2609.32241",
+        "code": "https://github.com/holdrain/Coverlock"
+      }
+    },
+    {
+      "title": "dOPSD: On-Policy Self-Distillation for Diffusion Language Models",
+      "authors": [
+        "Phuong Tuan Dat",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/37.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2607.04428",
+        "code": "https://github.com/tuandattt/dOPSD"
+      }
+    },
+    {
+      "title": "World Action Models: A Survey",
+      "authors": [
+        "Qiuhong Shen",
+        "Shihua Zhang",
+        "Yue Liao",
+        "Qi Li",
+        "Zhenxiong Tan",
+        "Shizun Wang",
+        "Shuicheng Yan",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/38.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "project": "https://world-action-models.github.io/",
+        "pdf": "https://arxiv.org/pdf/2606.20781",
+        "code": "https://github.com/world-action-models/awesome-world-action-models"
+      }
+    },
+    {
+      "title": "On-Policy Self-Evolution via Failure Trajectories for Agentic Safety Alignment",
+      "authors": [
+        "Bo Yin *",
+        "Qi Li *",
+        "Xinchao Wang"
+      ],
+      "venue": "Preprint (2026)",
+      "type": "preprint",
+      "thumbnail": "images/thumbs/39.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "project": "https://yinbo0927.github.io/FATE/",
+        "pdf": "https://arxiv.org/pdf/2605.11882",
+        "code": "https://github.com/YinBo0927/FATE"
+      }
+    },
+    {
       "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
       "authors": [
         "Xinyang Zhou",

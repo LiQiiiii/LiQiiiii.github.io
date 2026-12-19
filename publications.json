@@ -82,6 +82,23 @@
       }
     },
     {
+      "title": "Asynchronous Agentic Poisoning",
+      "authors": [
+        "Guangnian Wan *",
+        "Shizun Wang *",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "venue": "Neural Information Processing Systems (NeurIPS'26)",
+      "type": "publication",
+      "thumbnail": "images/thumbs/27.jpg",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2612.06851"
+      }
+    },
+    {
       "title": "ViMU: Benchmarking Video Metaphorical Understanding",
       "authors": [
         "Qi Li",
